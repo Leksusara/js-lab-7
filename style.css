@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #17263b; background: #f1f5f9; line-height: 1.5; }
+main { max-width: 1040px; margin: 28px auto; padding: 0 20px; }
+hr { border: 0; height: 3px; background: #28705d; border-radius: 3px; }
+header { padding: 12px 0 20px; }
+h1 { margin: 4px 0; font-size: 34px; }
+h2 { margin: 0 0 14px; font-size: 21px; }
+p { margin: 6px 0; }
+.eyebrow { color: #28705d; font-weight: bold; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+.author, footer { color: #526276; font-size: 14px; }
+.panel { background: white; border: 1px solid #dce4ec; border-radius: 12px; padding: 22px; margin-bottom: 16px; box-shadow: 0 3px 12px #17263b0b; }
+.stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.stat { padding: 8px 14px; background: #e9f3ef; border-radius: 7px; font-size: 14px; }
+.stat strong { color: #24634f; }
+form { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.field { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 160px; }
+label { font-size: 13px; font-weight: bold; }
+input, select, button { font: inherit; border-radius: 6px; padding: 9px 12px; }
+input, select { border: 1px solid #becbd8; background: white; color: inherit; width: 100%; }
+button { border: 1px solid #286c58; background: #286c58; color: white; cursor: pointer; }
+button:hover:not(:disabled) { background: #1e5142; color: white; }
+button.secondary { background: white; color: #286c58; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid #d5a62b; outline-offset: 2px; }
+#message { min-height: 24px; margin: 14px 0 8px; color: #526276; font-size: 14px; }
+#message.error, #details.error { color: #a32828; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 530px; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid #dce4ec; }
+th { background: #e8eef4; font-size: 13px; }
+tbody tr:nth-child(even) { background: #f8fafc; }
+tbody tr:hover { background: #fff3c3; }
+td button { font-size: 13px; padding: 6px 10px; white-space: nowrap; }
+nav { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
+#details p { margin: 5px 0; }
+#details a { color: #24634f; }
+footer { padding: 2px 0 12px; }
+@media (max-width: 600px) { main { margin: 12px auto; padding: 0 10px; } .panel { padding: 14px; } h1 { font-size: 27px; } }

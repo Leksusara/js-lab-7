@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Python",
+    "category": "programming",
+    "description": "Вихідний код мови Python",
+    "repo": "python/cpython"
+  },
+  {
+    "name": "JavaScript Algorithms",
+    "category": "programming",
+    "description": "Алгоритми та структури даних",
+    "repo": "trekhleb/javascript-algorithms"
+  },
+  {
+    "name": "Free Programming Books",
+    "category": "programming",
+    "description": "Добірка безкоштовних книг",
+    "repo": "EbookFoundation/free-programming-books"
+  },
+  {
+    "name": "Linux",
+    "category": "linux",
+    "description": "Вихідний код ядра Linux",
+    "repo": "torvalds/linux"
+  },
+  {
+    "name": "The Art of Command Line",
+    "category": "linux",
+    "description": "Поради з командного рядка",
+    "repo": "jlevy/the-art-of-command-line"
+  },
+  {
+    "name": "ShellCheck",
+    "category": "linux",
+    "description": "Перевірка shell-скриптів",
+    "repo": "koalaman/shellcheck"
+  },
+  {
+    "name": "Ansible",
+    "category": "devops",
+    "description": "Автоматизація налаштувань",
+    "repo": "ansible/ansible"
+  },
+  {
+    "name": "Kubernetes",
+    "category": "devops",
+    "description": "Оркестрація контейнерів",
+    "repo": "kubernetes/kubernetes"
+  },
+  {
+    "name": "Docker Docs",
+    "category": "devops",
+    "description": "Документація Docker",
+    "repo": "docker/docs"
+  }
+]

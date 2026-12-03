@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панченко Олександр — ІА-401 | IT-каталог</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+    <hr>
+    <header>
+        <p class="eyebrow">Лабораторна робота №7 · JavaScript</p>
+        <h1>Каталог IT-ресурсів</h1>
+        <p>Навчальні репозиторії для програмування, Linux та DevOps.</p>
+        <p class="author">Панченко Олександр, ІА-401</p>
+    </header>
+    <section class="panel" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Навчальні матеріали</h2>
+        <div id="stats" class="stats"></div>
+        <form id="search-form" novalidate>
+            <div class="field"><label for="search">Назва ресурсу</label>
+                <input id="search" type="text" placeholder="Наприклад, Python"></div>
+            <div class="field"><label for="category">Категорія</label>
+                <select id="category"><option value="all">Усі категорії</option></select></div>
+            <button type="submit" id="search-button" disabled>Пошук</button>
+            <button type="button" id="reset" class="secondary" disabled>Скинути</button>
+        </form>
+        <p id="message" role="status">Завантаження каталогу…</p>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Назва</th><th>Категорія</th><th>Опис</th><th>Дія</th></tr></thead>
+                <tbody id="resources"></tbody>
+            </table>
+        </div>
+        <nav aria-label="Сторінки каталогу">
+            <button id="prev" class="secondary" disabled>Назад</button>
+            <span id="page">—</span>
+            <button id="next" class="secondary" disabled>Далі</button>
+        </nav>
+    </section>
+    <section class="panel" aria-labelledby="details-title">
+        <h2 id="details-title">Інформація з GitHub API</h2>
+        <div id="details" role="status">Натисніть «Деталі» біля будь-якого ресурсу.</div>
+    </section>
+    <footer>HTML · CSS · JavaScript · JSON · Fetch API</footer>
+    <hr>
+</main>
+</body>
+</html>
